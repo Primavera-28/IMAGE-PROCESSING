@@ -1,0 +1,3 @@
+Python version 3.9
+tensorflow version 2.15.0 > agar sama dengan file .h5 dari techable machine
+opencv-python version 4.10.0.84 > versi yang cocok untuk numpy 1.26.4 yang dibawa oleh tensorflow 2.15.0
